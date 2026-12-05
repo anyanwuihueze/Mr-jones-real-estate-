@@ -1,0 +1,6 @@
+{
+  "name": "MEGA EJ CONNECTION",
+  "description": "Nigerian construction, civil infrastructure, residential estate development, and building-material supply company led by Emebradu Jones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

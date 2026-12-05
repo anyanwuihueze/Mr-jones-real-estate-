@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#172B45" />
+  <rect x="36" y="36" width="440" height="440" rx="72" fill="none" stroke="#B89A62" stroke-opacity="0.35" stroke-width="4" />
+  <!-- Architectural structural frame & pitched elevation -->
+  <path d="M116 372V188L216 124L316 188V372" fill="none" stroke="#FAFAF8" stroke-width="26" stroke-linecap="square" stroke-linejoin="miter" />
+  <path d="M256 372V226L340 176L396 212V372" fill="none" stroke="#B89A62" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter" />
+  <line x1="88" y1="372" x2="424" y2="372" stroke="#B89A62" stroke-width="18" stroke-linecap="square" />
+  <rect x="184" y="236" width="64" height="136" fill="none" stroke="#FAFAF8" stroke-width="16" />
+</svg>
