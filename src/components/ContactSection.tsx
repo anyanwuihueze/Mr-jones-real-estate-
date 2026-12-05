@@ -18,6 +18,7 @@ const PROJECT_TYPES = [
   'Abia State Project / Collaboration Enquiry',
   'Subcontracting Engagement',
   'Financing-Related Discussion',
+  'Development & Investment Partnership',
 ];
 
 export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedTopic }) => {

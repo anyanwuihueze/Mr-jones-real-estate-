@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { AboutSection } from './components/AboutSection';
 import { AbiaStateSection } from './components/AbiaStateSection';
 import { ContactSection } from './components/ContactSection';
+import { DevelopmentPartnershipsSection } from './components/DevelopmentPartnershipsSection';
 import { Footer } from './components/Footer';
 import { GallerySection } from './components/GallerySection';
 import { HeroSection } from './components/HeroSection';
@@ -235,6 +236,10 @@ export default function App() {
           projects={projects}
           onUpdateProject={handleUpdateProject}
           onEnquireProject={(title) => scrollToContact(`Project Enquiry: ${title}`)}
+        />
+
+        <DevelopmentPartnershipsSection
+          onEnquire={() => scrollToContact('Development & Investment Partnership')}
         />
 
         <AbiaStateSection
